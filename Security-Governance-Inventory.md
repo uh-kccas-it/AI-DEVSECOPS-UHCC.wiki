@@ -27,6 +27,7 @@ This document serves as the formal, verified inventory and security control matr
 | **Clinical Trials Unit** | Local Llama 3 (HPC Koa) | Tier 1 | Regulated (HIPAA) | Patient Trial Data | **Approved** (DSR-2026-001) | Yubikey | 2026-05-01 |
 | **Genomics Lab** | BioGPT (Enterprise BAA) | Tier 2 | Sensitive (Proprietary) | Genomic Sequences | **Approved** (SR-8842) | Duo | 2026-05-01 |
 | **Administrative Office** | Microsoft Copilot | Tier 2 | Restricted | Meeting Notes/Schedules | **Approved** | Duo | 2026-05-01 |
+| **CI/CD Security Team** | Promptfoo (CLI) | Tier 1-3 | All Pipeline Data | LLM Evaluation / Prompt Testing | **Approved** | Native CI | 2026-05-01 |
 
 > [!IMPORTANT]
 > The AI Tool Inventory has undergone strict forensic verification to ensure no `Sensitive` or `Regulated` PHI data traverses unauthorized web endpoints. All Tier 1 systems are air-gapped without external API calls. All compliance errors have been permanently remediated in preparation for the July 2026 certification.

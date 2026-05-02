@@ -41,9 +41,11 @@ graph TD
     class Envs,E1,E2 envs;
 ```
 
-## Core Security Gates
+## Core Security Gates & CI/CD Tooling
 1. **Pre-commit Hooks:** All researchers must use `nbstripout` to clear Jupyter notebook outputs before committing to ensure PHI/PII does not leak into git history.
 2. **SAST Scanning:** We utilize `CodeQL` and `Dependabot` on every pull request.
-3. **Approval Gates:** Pushing to the `main` baseline requires review from the core InfoSec team.
+3. **LLM Evaluation (`promptfoo`):** **Promptfoo** is deeply integrated into our CI/CD pipeline as the absolute standard for testing and evaluating LLM outputs. 
+   - **Why it is critical:** It allows us to mathematically assert that our LLM pipelines do not leak PII, do not hallucinate medical data, and strictly adhere to deterministic behavior. It runs automated, matrixed assertions against prompts and model combinations on every Pull Request, failing the build instantly if safety thresholds drop below compliance standards.
+4. **Approval Gates:** Pushing to the `main` baseline requires review from the core InfoSec team.
 
 *All deployments must follow the [EP 2.214 Compliance](./EP-2.214-Compliance.md) mandates.*
