@@ -11,6 +11,7 @@ Please explore the following documentation pages to deeply understand our govern
 1. **[EP 2.214 AI Agent Compliance](./EP-2.214-Compliance.md)**: Rules of engagement for AI Agents, LLMs, and autonomous systems interacting with UH Institutional Data.
 2. **[Data Classification & Risk Tiers](./Data-Classification.md)**: A deep dive into the four data tiers (Public, Restricted, Sensitive, Regulated) and where they can be processed.
 3. **[Automated ML Ops Architecture](./ML-Ops-Architecture.md)**: Diagrams and workflow documentation for the CI/CD pipeline (Linting, Security Scanning, Deployment).
+4. **[Security Governance & AI Tool Inventory](./Security-Governance-Inventory.md)**: The verified, forensic-grade master inventory of all AI tools and NIST 800-53 security controls in use at UHCC.
 
 ## 🧑‍💻 Contributing
 This project is open-source. For guidelines on contributing secure, audited code, please review our `CONTRIBUTING.md` and `SECURITY.md` policies in the main repository.
